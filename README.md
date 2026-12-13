@@ -6,7 +6,7 @@ HID), jadi laptop atau HP mengenalinya sebagai mouse sungguhan — tanpa
 kabel, tanpa driver, tanpa aplikasi tambahan.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/QcNWqtNiN0Q
 
 ## Cara pakai
 
