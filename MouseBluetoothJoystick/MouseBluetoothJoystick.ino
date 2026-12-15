@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://youtube.com/shorts/QcNWqtNiN0Q
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // MouseBluetoothJoystick.ino
 // Joystick KY-023 jadi mouse Bluetooth (BLE HID) untuk laptop/HP.
 // Mouse laptop rusak? Joystick bekas stik game ini menggantikannya —
